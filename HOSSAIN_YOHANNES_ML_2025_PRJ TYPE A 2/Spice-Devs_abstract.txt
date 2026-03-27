@@ -1,0 +1,5 @@
+This project implements an Artificial Neural Network built from scratch in Python for classification on the MONKs dataset and regression on the ML-CUP competition. 
+For the CUP task, a preliminary screening phase was performed using coarse grid search followed by refined grid search to reduce the hyper-parameter search space. 
+Model performance was evaluated using 5-fold cross-validation. 
+The best configuration for the CUP dataset used the ReLU activation function. 
+In contrast, the MONKs dataset was trained using the sigmoid activation function.

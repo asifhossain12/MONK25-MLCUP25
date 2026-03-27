@@ -1,0 +1,1262 @@
+[
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.1,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.2,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.1,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 0.0001,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 2,
+        "activation": "tanh",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "sigmoid",
+        "init_type": "he"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "xavier"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "small_random"
+    },
+    {
+        "lr": 0.05,
+        "l2_lambda": 1e-06,
+        "n_hidden": 3,
+        "activation": "tanh",
+        "init_type": "he"
+    }
+]
